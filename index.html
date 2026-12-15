@@ -95,6 +95,9 @@ ol{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .st span{display:flex;justify-content:space-between;font-size:14px}
 .st i{display:block;height:10px;border-radius:9px;background:#ffffff1a;overflow:hidden}
 .st i b{display:block;height:100%;background:linear-gradient(90deg,var(--pink),var(--gold));transition:width .6s}
+.st.neg>span>span+span{color:#ff5a5a;font-weight:900}
+.st.over i{overflow:visible}.st.over i b{animation:sh .5s infinite;box-shadow:0 0 14px var(--gold)}.st.over>span>span+span{color:var(--gold);font-weight:900}
+.st.odd i b{background:repeating-linear-gradient(45deg,#ffd84d 0 10px,#ffb300 10px 20px)}.st.odd>span>span+span{color:#ffd84d;font-weight:900}
 .quote{background:#ffffff12;border-radius:12px;padding:10px;font-size:15px;margin-bottom:14px}
 .x{position:absolute;top:10px;inset-inline-start:10px;width:44px;height:44px;border-radius:50%;background:#ffffff1a;font-size:20px}
 .acts{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
@@ -134,7 +137,8 @@ const P=[
  {n:'ابوداحم',t:'أبو النيران',q:'الصوت يوصل للجيران قبل الطلقة',r:'أبوداحم لو كان الصراخ مهارة كان هو الأول بفارق قارة'},
  {n:'فراس',t:'دخل التوب 10 بالواسطة',q:'المهم إنه موجود 🙏',r:'فراس العاشر لأن القائمة ما فيها 11'}
 ];
-const stats=['الإيم','الحظ','الأعذار','الصراخ','الكامبنق','الثقة الزايدة'];
+const stats=['الإيم','الحظ','الأعذار','الصراخ','التخبي','ثقة اللجنة فيه'];
+const V=[[100,70,88,90,32,90],[100,0,100,100,0,0],[96,-50,0,10,33,82],[80,43,50,0,2000,93],[82,72,72,47,50,90],[79,80,34,29,20,80],[80,34,10,0,23,80],[53,53,43,10,35,-100],[50,66,10,10,10,78],[41,21,99,55,'أستاذ جبنة',76]];
 const news=['عاجل: حسان لا يزال الأول والباقين يحاولون يتقبلون الواقع 🔥','مصادر: أبوسليمان يتمرن 18 ساعة يوميًا عشان يصير الأول (بدون فايدة)','تركي يرفع شكوى رسمية ضد شركة الاتصالات للمرة الـ47','فراس يحتفل بالمركز العاشر كأنه كسب كأس العالم 🏆','ابوداحم يكسر الرقم القياسي في عدد الديسيبلات بالمايك','بريلينت يعلن خطة جديدة: "روحوا يسار"'];
 let order=P.map((_,i)=>i), hype=P.map(()=>0), cur=0;
 try{const h=JSON.parse(localStorage.getItem('hype10'));if(Array.isArray(h)&&h.length===10)hype=h}catch(e){}
@@ -153,7 +157,7 @@ function open(i){
   $('mAv').textContent=first(P[i].n);$('mAv').style.background=C[pos];
   $('mName').textContent=P[i].n;$('mTitle').textContent='المركز '+(pos+1)+' — '+P[i].t;
   $('mQuote').textContent='"'+P[i].q+'"';
-  $('mStats').innerHTML=stats.map((s,k)=>{let v=Math.round(20+rand(i,k)*80);if(i===0&&k===0)v=100;if(i===2&&k===2)v=100;if(i===8&&k===3)v=100;if(i===4&&k===4)v=100;return `<div class="st"><span><span>${s}</span><span>${v}%</span></span><i><b style="width:${v}%"></b></i></div>`}).join('');
+  $('mStats').innerHTML=stats.map((s,k)=>{const v=V[i][k],num=typeof v==='number',w=!num?100:v>100?125:Math.max(0,v),c=!num?'odd':v<0?'neg':v>100?'over':'';return `<div class="st ${c}"><span><span>${s}</span><span>${num?v+'%':v}</span></span><i><b style="width:${w}%"></b></i></div>`}).join('');
   $('mod').classList.add('on');$('close').focus();
 }
 const close=()=>$('mod').classList.remove('on');

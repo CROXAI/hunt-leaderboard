@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ليدر بورد هنت</title>
+<meta name="claude:search" content="صفحة ليدر بورد مضحكة وتفاعلية لأفضل عشرة لاعبين، فيها منصة تتويج للثلاثة الأوائل وقائمة بالترتيب. تضغط على أي لاعب يطلع لك لقبه وإحصائيات مضحكة، وتقدر تشجعه بزر الحماس وترمي عليه ورق ملون. شكلها ساحة ألعاب ليلية بألوان ذهبية ونيون.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#120a2a;--bg2:#1d1145;--ink:#fff7e6;--mut:#c9bce8;--gold:#ffc83d;--pink:#ff3d8b;--cyan:#3de8ff;--silver:#dfe6f0;--bronze:#e08a4a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Cairo,Tahoma,sans-serif;overflow-x:clip}
+h1,h2,.big{font-family:Lalezar,Cairo,sans-serif;font-weight:400;line-height:1.05;margin:0}
+button{font:inherit;cursor:pointer;border:0;color:inherit}
+button:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.ticker{background:var(--pink);color:#fff;font-weight:900;overflow:hidden;white-space:nowrap;padding:8px 0;font-size:15px}
+.ticker span{display:inline-block;padding-inline-start:100%;animation:tk 28s linear infinite}
+@keyframes tk{to{transform:translateX(100%)}}
+header{background:radial-gradient(circle at 50% 0,#3a1f86 0,var(--bg) 70%);padding:28px 16px 0;text-align:center}
+header h1{font-size:clamp(40px,9vw,72px);color:var(--gold);text-shadow:0 4px 0 #8a5a00,0 0 30px #ffc83d66}
+header p{color:var(--mut);margin:6px 0 0;font-size:17px}
+</style>
+<div class="ticker" aria-hidden="true"><span id="tick">عاجل: حسان لا يزال الأول والباقين يحاولون يتقبلون الواقع 🔥</span></div>
+<header>
+  <h1>توب 10 لعيبة هنت في العالم</h1>
+  <p>الترتيب الرسمي المعتمد من لجنة ما لها أي علاقة بالموضوع</p>
+</header>
+
+<style>
+.podium{display:flex;justify-content:center;align-items:flex-end;gap:clamp(8px,2vw,20px);padding:30px 16px 0;max-width:820px;margin:0 auto;background:radial-gradient(circle at 50% 0,#3a1f86 0,transparent 70%)}
+.pd{flex:1;max-width:240px;display:flex;flex-direction:column;align-items:center;background:none;padding:0}
+.av{width:clamp(70px,18vw,120px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font-family:Lalezar,sans-serif;font-size:clamp(30px,8vw,54px);color:#1a0f3a;position:relative;transition:transform .2s;border:5px solid #fff3}
+.pd:hover .av{transform:translateY(-6px) rotate(-4deg)}
+.crown{position:absolute;top:-34px;font-size:38px;animation:bob 1.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-6px) rotate(8deg)}}
+.nm{font-weight:900;font-size:clamp(16px,3.6vw,22px);margin:10px 0 2px}
+.tg{font-size:13px;color:var(--mut);min-height:2.6em;text-align:center;padding:0 4px}
+.blk{width:100%;margin-top:8px;border-radius:14px 14px 0 0;display:grid;place-items:start center;padding-top:10px;font-family:Lalezar,sans-serif;font-size:clamp(40px,10vw,70px);color:#1a0f3a}
+.p1 .blk{height:200px;background:linear-gradient(var(--gold),#d99a00)}.p1 .av{background:var(--gold);box-shadow:0 0 40px #ffc83d99}
+.p2 .blk{height:150px;background:linear-gradient(var(--silver),#a9b4c4)}.p2 .av{background:var(--silver)}
+.p3 .blk{height:110px;background:linear-gradient(var(--bronze),#a65a24)}.p3 .av{background:var(--bronze)}
+</style>
+<section class="podium" id="podium" aria-label="منصة التتويج"></section>
+
+<style>
+.board{background:var(--bg2);padding:30px 16px 40px}
+.wrap{max-width:820px;margin:0 auto}
+.bar{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;margin-bottom:16px}
+.bar h2{font-size:clamp(28px,6vw,40px);color:var(--cyan)}
+.btn{background:var(--pink);padding:10px 18px;border-radius:999px;font-weight:900;min-height:44px;box-shadow:0 4px 0 #a01650;transition:transform .1s}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 #a01650}
+.btn.alt{background:var(--cyan);color:#10052a;box-shadow:0 4px 0 #1b8fa0}
+ol{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.row{width:100%;display:grid;grid-template-columns:52px 52px minmax(0,1fr) auto;gap:12px;align-items:center;background:#ffffff0d;border:2px solid #ffffff14;border-radius:16px;padding:10px 14px;text-align:start;transition:transform .15s,background .15s}
+.row:hover{transform:scale(1.02);background:#ffffff1a}
+.rk{font-family:Lalezar,sans-serif;font-size:32px;color:var(--gold);text-align:center}
+.sm{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-family:Lalezar,sans-serif;font-size:26px;color:#10052a}
+.info b{display:block;font-size:19px}
+.info small{color:var(--mut);font-size:13px}
+.hp{font-weight:900;color:var(--pink);font-size:15px;white-space:nowrap}
+.row.shake{animation:sh .4s}
+@keyframes sh{25%{transform:translateX(-8px) rotate(-2deg)}75%{transform:translateX(8px) rotate(2deg)}}
+.foot{text-align:center;color:var(--mut);font-size:13px;margin-top:26px}
+</style>
+<section class="board">
+  <div class="wrap">
+    <div class="bar">
+      <h2>الترتيب الكامل</h2>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <button class="btn alt" id="shuffle">لخبط الترتيب 🎲</button>
+        <button class="btn" id="reset">رجّع الحق لأصحابه</button>
+      </div>
+    </div>
+    <ol id="list"></ol>
+    <p class="foot">اضغط على أي لاعب تشوف ملفه السري 🕵️ — الألقاب والإحصائيات كلها هبال</p>
+  </div>
+</section>
+
+<style>
+.mod{position:fixed;inset:0;background:#000a;display:none;place-items:center;padding:16px;z-index:9}
+.mod.on{display:grid}
+.card{background:linear-gradient(160deg,#2b1870,#140a33);border:3px solid var(--gold);border-radius:24px;padding:24px;width:min(420px,100%);text-align:center;position:relative;animation:pop .3s}
+@keyframes pop{from{transform:scale(.6) rotate(-6deg);opacity:0}}
+.card .sm{width:90px;height:90px;font-size:44px;margin:0 auto}
+.card h2{font-size:38px;margin-top:10px;color:var(--gold)}
+.card .tt{color:var(--cyan);font-weight:900}
+.stats{display:grid;gap:8px;margin:16px 0;text-align:start}
+.st span{display:flex;justify-content:space-between;font-size:14px}
+.st i{display:block;height:10px;border-radius:9px;background:#ffffff1a;overflow:hidden}
+.st i b{display:block;height:100%;background:linear-gradient(90deg,var(--pink),var(--gold));transition:width .6s}
+.quote{background:#ffffff12;border-radius:12px;padding:10px;font-size:15px;margin-bottom:14px}
+.x{position:absolute;top:10px;inset-inline-start:10px;width:44px;height:44px;border-radius:50%;background:#ffffff1a;font-size:20px}
+.acts{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%) translateY(120px);background:var(--gold);color:#1a0f3a;font-weight:900;padding:12px 20px;border-radius:999px;transition:transform .3s;z-index:10;max-width:90vw;text-align:center}
+.toast.on{transform:translateX(-50%) translateY(0)}
+canvas{position:fixed;inset:0;pointer-events:none;z-index:11}
+</style>
+<div class="mod" id="mod" role="dialog" aria-modal="true" aria-labelledby="mName">
+  <div class="card">
+    <button class="x" id="close" aria-label="إغلاق">✕</button>
+    <div class="sm" id="mAv"></div>
+    <h2 id="mName"></h2>
+    <div class="tt" id="mTitle"></div>
+    <div class="stats" id="mStats"></div>
+    <div class="quote" id="mQuote"></div>
+    <div class="acts">
+      <button class="btn" id="hype">شجّعه 📣</button>
+      <button class="btn alt" id="roast">طقطق عليه 😂</button>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+<canvas id="cf"></canvas>
+
+<script>
+{
+const C=['#ffc83d','#dfe6f0','#e08a4a','#3de8ff','#ff3d8b','#9b7bff','#7dffb0','#ff9d3d','#ff6b6b','#6bc1ff'];
+const P=[
+ {n:'حسان',t:'الأسطورة اللي ما ينهزم',q:'يقولون إنه يكسب حتى وهو نايم',r:'حسان صار الأول لدرجة إن اللعبة تطلب منه نصايح'},
+ {n:'أبوسليمان',t:'الثاني بفارق شعرة',q:'كل يوم يقول "بكرة بطيّحه" وبكرة ما جا',r:'أبوسليمان يحب المركز الثاني لدرجة إنه يركن سيارته ثاني موقف'},
+ {n:'تركي',t:'الأفضل',q:'"والله النت قطع" — تركي، كل جيم',r:'تركي لو خسر يلوم الراوتر، ولو كسب يقول "عادي متعود"'},
+ {n:'عبد المجيد',t:'الهادئ اللي يخوّف',q:'ما يتكلم بالمايك، يتكلم بالنتايج',r:'عبد المجيد ساكت طول الجيم لأنه مشغول يحسب كم واحد بيطيّح'},
+ {n:'أحمد',t:'ملك الاوفيسر',q:'جالس بنفس الزاوية من 2024',r:'أحمد يكامب لدرجة إن الزاوية صارت باسمه في الخريطة'},
+ {n:'ابو عبد الرحمن',t:'العمّ الخبير',q:'"يا عيال أنا لعبت قبل لا تولدون"',r:'أبو عبد الرحمن يلعب بخبرة 30 سنة وبإيم 3 سنين'},
+ {n:'بندر',t:'الموت الهادئ',q:'يدخل الفايت قبل لا يفهم وش صاير',r:'بندر شعاره: "أدخل وبعدين نشوف" — وغالبًا ما يشوف'},
+ {n:'بريلينت',t:'العبقري (حسب الاسم بس)',q:'اسمه بريلينت بس الخطة دايم "روحوا يمين"',r:'بريلينت سمّى نفسه عبقري عشان محد ثاني بيسويها'},
+ {n:'ابوداحم',t:'أبو النيران',q:'الصوت يوصل للجيران قبل الطلقة',r:'أبوداحم لو كان الصراخ مهارة كان هو الأول بفارق قارة'},
+ {n:'فراس',t:'دخل التوب 10 بالواسطة',q:'المهم إنه موجود 🙏',r:'فراس العاشر لأن القائمة ما فيها 11'}
+];
+const stats=['الإيم','الحظ','الأعذار','الصراخ','الكامبنق','الثقة الزايدة'];
+const news=['عاجل: حسان لا يزال الأول والباقين يحاولون يتقبلون الواقع 🔥','مصادر: أبوسليمان يتمرن 18 ساعة يوميًا عشان يصير الأول (بدون فايدة)','تركي يرفع شكوى رسمية ضد شركة الاتصالات للمرة الـ47','فراس يحتفل بالمركز العاشر كأنه كسب كأس العالم 🏆','ابوداحم يكسر الرقم القياسي في عدد الديسيبلات بالمايك','بريلينت يعلن خطة جديدة: "روحوا يسار"'];
+let order=P.map((_,i)=>i), hype=P.map(()=>0), cur=0;
+try{const h=JSON.parse(localStorage.getItem('hype10'));if(Array.isArray(h)&&h.length===10)hype=h}catch(e){}
+const save=()=>{try{localStorage.setItem('hype10',JSON.stringify(hype))}catch(e){}};
+const first=s=>s.replace(/^(ابو|أبو)\s?/,'').trim()[0];
+const $=id=>document.getElementById(id);
+const rand=(i,k)=>{let x=Math.sin((i+1)*99+(k+1)*7.3)*1e4;return x-Math.floor(x)};
+
+function render(){
+  const pod=[1,0,2].map(pos=>{const i=order[pos];return `<button class="pd p${pos+1}" data-i="${i}" aria-label="${P[i].n}، المركز ${pos+1}"><div class="av">${pos===0?'<span class="crown">👑</span>':''}${first(P[i].n)}</div><div class="nm">${P[i].n}</div><div class="tg">${P[i].t}</div><div class="blk">${pos+1}</div></button>`}).join('');
+  $('podium').innerHTML=pod;
+  $('list').innerHTML=order.map((i,pos)=>`<li><button class="row" data-i="${i}"><span class="rk">${pos+1}</span><span class="sm" style="background:${C[pos]}">${first(P[i].n)}</span><span class="info"><b>${P[i].n}</b><small>${P[i].t}</small></span><span class="hp" id="h${i}">🔥 ${hype[i]}</span></button></li>`).join('');
+}
+function open(i){
+  cur=i;const pos=order.indexOf(i);
+  $('mAv').textContent=first(P[i].n);$('mAv').style.background=C[pos];
+  $('mName').textContent=P[i].n;$('mTitle').textContent='المركز '+(pos+1)+' — '+P[i].t;
+  $('mQuote').textContent='"'+P[i].q+'"';
+  $('mStats').innerHTML=stats.map((s,k)=>{let v=Math.round(20+rand(i,k)*80);if(i===0&&k===0)v=100;if(i===2&&k===2)v=100;if(i===8&&k===3)v=100;if(i===4&&k===4)v=100;return `<div class="st"><span><span>${s}</span><span>${v}%</span></span><i><b style="width:${v}%"></b></i></div>`}).join('');
+  $('mod').classList.add('on');$('close').focus();
+}
+const close=()=>$('mod').classList.remove('on');
+let tt;function toast(m){$('toast').textContent=m;$('toast').classList.add('on');clearTimeout(tt);tt=setTimeout(()=>$('toast').classList.remove('on'),2600)}
+
+const cv=$('cf'),cx=cv.getContext('2d');let bits=[];
+function boom(){
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  cv.width=innerWidth;cv.height=innerHeight;
+  for(let k=0;k<120;k++)bits.push({x:innerWidth/2,y:innerHeight/2,vx:(Math.random()-.5)*16,vy:Math.random()*-16-4,c:C[k%10],s:6+Math.random()*6,a:Math.random()*6,l:90});
+  if(bits.length<=120)tick();
+}
+function tick(){
+  cx.clearRect(0,0,cv.width,cv.height);
+  bits.forEach(b=>{b.x+=b.vx;b.y+=b.vy;b.vy+=.5;b.a+=.2;b.l--;cx.save();cx.translate(b.x,b.y);cx.rotate(b.a);cx.fillStyle=b.c;cx.fillRect(-b.s/2,-b.s/4,b.s,b.s/2);cx.restore()});
+  bits=bits.filter(b=>b.l>0&&b.y<cv.height+20);
+  if(bits.length)requestAnimationFrame(tick);else cx.clearRect(0,0,cv.width,cv.height);
+}
+
+document.addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b)open(+b.dataset.i)});
+$('close').onclick=close;
+$('mod').onclick=e=>{if(e.target.id==='mod')close()};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+$('hype').onclick=()=>{hype[cur]++;save();$('h'+cur).textContent='🔥 '+hype[cur];boom();toast('يااا '+P[cur].n+'! 🔥 الحماس صار '+hype[cur])};
+$('roast').onclick=()=>{toast(P[cur].r);const r=document.querySelector('.row[data-i="'+cur+'"]');if(r){r.classList.remove('shake');void r.offsetWidth;r.classList.add('shake')}};
+$('shuffle').onclick=()=>{order.sort(()=>Math.random()-.5);render();toast(P[order[0]].n+' صار الأول؟! أكيد فيه غش 🤨')};
+$('reset').onclick=()=>{order=P.map((_,i)=>i);render();boom();toast('رجعنا للحقيقة المرّة: حسان الأول 👑')};
+let n=0;setInterval(()=>{n=(n+1)%news.length;$('tick').textContent=news[n]},28000);
+render();
+}
+</script>
+</body>
+</html>
